@@ -1,0 +1,11 @@
+{
+  "title": "Flourish and Frost",
+  "description": "A pastel-themed bakery app enabling custom cake orders, delivery scheduling, order tracking, and inspiration browsing with a playful cat motif.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

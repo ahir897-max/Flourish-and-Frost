@@ -1,0 +1,6 @@
+project_id = "sttwmfzyycwcjemxpihh"
+
+[functions.make-server-6aa5e583]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/make-server-6aa5e583/index.ts"

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-blush: #FFD3E4;
+  --color-cream: #FFF1E1;
+  --color-raspberry: #D6336C;
+  --color-plum: #4A2E3B;
+  --color-gold: #F2B705;
+  --color-plum-light: #7A5568;
+  --font-display: 'Fredoka', sans-serif;
+  --font-body: 'Quicksand', sans-serif;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #FFF1E1;
+  background-image: url('/src/imports/281543724386507.jpg');
+  background-repeat: repeat;
+  background-size: 320px;
+  background-attachment: fixed;
+  color: #4A2E3B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Hide scrollbar but allow scrolling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFD3E4;
+  border-radius: 9999px;
+}
+
+input, textarea, select {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* Soft overlay so content sections stay readable over the pattern */
+main > div,
+main > section {
+  background-color: transparent;
+}
